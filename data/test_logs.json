@@ -1,0 +1,512 @@
+[
+  {
+    "system": "HDFS",
+    "component": "DataNode",
+    "level": "ERROR",
+    "content": "2026-06-20T14:23:11.456Z WARN  [DataNode: dn02.cluster.local/10.12.5.22] Block BP-987654321-10.12.5.10-1698765432109:blk_1122334455667788 is reported as corrupt by replica on /data/hdfs/datanode/current/BP-987654321/current/finalized/subdir1/subdir2/blk_1122334455667788, but checksum mismatch persists after 3 retries; marking replica as bad and initiating recovery from remote rack.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "storage"
+    }
+  },
+  {
+    "system": "Hadoop",
+    "component": "ResourceManager",
+    "level": "FATAL",
+    "content": "2026-06-20T09:17:03.789Z FATAL [ResourceManager: rm01.enterprise.net/172.31.8.15] Application attempt appattempt_1698765432109_0001_000001 failed to allocate container on node node05 (10.10.0.45) due to persistent disk write latency > 500ms for 5 consecutive heartbeats; marking node as unhealthy and killing all containers.",
+    "ground_truth": {
+      "severity": "Critical",
+      "category": "storage"
+    }
+  },
+  {
+    "system": "Linux",
+    "component": "Kernel",
+    "level": "ERROR",
+    "content": "Jun 20 14:30:12 prod-web-07 kernel: [1234567.890123] mce: [Hardware Error]: Machine check events logged - CPU 2: core 0, socket 1, L1 data cache parity error, ADDR 0x7f8a3b2c1d00, STATUS 0xbd80000000000134, MCG_STATUS 0x0000000000000005, retry failed.",
+    "ground_truth": {
+      "severity": "Critical",
+      "category": "memory"
+    }
+  },
+  {
+    "system": "Apache",
+    "component": "mod_ssl",
+    "level": "ERROR",
+    "content": "[Sat Jun 20 14:22:45.678901 2026] [ssl:error] [pid 12345] [client 203.0.113.45:54321] AH02032: Hostname 'api-payment.internal' provided via SNI and hostname 'legacy-payment.internal' provided via HTTP are different, and client certificate validation failed for CN=legacy-payment.internal,OU=IT,O=Enterprise; aborting handshake after 3 retries.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "auth"
+    }
+  },
+  {
+    "system": "BGL",
+    "component": "FrontEndNode",
+    "level": "FATAL",
+    "content": "2026-06-20 14:45:33,112 FATAL [FE-Node: fenode03 (10.6.0.88)] Persistent I/O timeout on /dev/sdc (mount point /mnt/scratch) after 5 retries; erasure coding rebuild stalled for stripe 0x9a8b7c6d, triggering emergency migration of all jobs on rack R04.",
+    "ground_truth": {
+      "severity": "Critical",
+      "category": "storage"
+    }
+  },
+  {
+    "system": "HDFS",
+    "component": "NameNode",
+    "level": "ERROR",
+    "content": "2026-06-20T11:05:22.123Z ERROR [NameNode: nn-primary.corp.com/192.168.10.2] Lease recovery for file /data/analytics/streaming/events_2026-06-20.parquet failed because client 192.168.1.99:49876 has not renewed lease for 120s; aborting recovery and marking file for deletion after 2 more heartbeat failures.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "application"
+    }
+  },
+  {
+    "system": "Linux",
+    "component": "Network",
+    "level": "ERROR",
+    "content": "Jun 20 15:01:10 db-cluster-02 kernel: [9876543.210987] net_ratelimit: 10 callbacks suppressed; eth0: Detected tx unit hang in queue 3, timeout 60000 ms, tx_pending 128, state 0x00000001, resetting adapter after 2 prior resets in 5 minutes.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "network"
+    }
+  },
+  {
+    "system": "Apache",
+    "component": "mod_proxy",
+    "level": "ERROR",
+    "content": "[Sat Jun 20 15:30:55.432109 2026] [proxy:error] [pid 23456] (111)Connection refused: AH00957: HTTP: attempt to connect to 10.20.30.40:8080 (backend-app-01) failed after 3 retries, worker status: 'busy' and 'retry' set, last error: 'backend node unreachable via keepalive'.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "network"
+    }
+  },
+  {
+    "system": "Hadoop",
+    "component": "NodeManager",
+    "level": "WARN",
+    "content": "2026-06-20T10:45:18.654Z WARN  [NodeManager: nm03.data-zone/10.5.1.200] Container [container_1698765432109_0002_01_000005] exceeded memory limit by 18% (actual 7.2GB vs limit 6.1GB) and then triggered GC thrashing for 45 seconds; killing container and marking attempt for speculative execution.",
+    "ground_truth": {
+      "severity": "Medium",
+      "category": "memory"
+    }
+  },
+  {
+    "system": "BGL",
+    "component": "ComputeNode",
+    "level": "ERROR",
+    "content": "2026-06-20 16:10:44,567 ERROR [ComputeNode: cn07 (10.7.4.22)] Link failure detected on torus link X+ (port 4) between cn07 and cn12; fabric re-route initiated but 4 active MPI jobs reported packet loss > 5%, triggering checkpoint and evacuation of job ID 4421.",
+    "ground_truth": {
+      "severity": "Critical",
+      "category": "network"
+    }
+  },
+  {
+    "system": "Linux",
+    "component": "Systemd",
+    "level": "FATAL",
+    "content": "Jun 20 16:45:30 logging-host systemd[1]: Unit docker.service failed to start: control process exited with code 'exited', status=203/EXEC, and 5 consecutive restart attempts failed within 30s; manual intervention required.",
+    "ground_truth": {
+      "severity": "Critical",
+      "category": "application"
+    }
+  },
+  {
+    "system": "Apache",
+    "component": "core",
+    "level": "ERROR",
+    "content": "[Sat Jun 20 17:02:18.987654 2026] [core:error] [pid 34567] (24)Too many open files: AH00023: Couldn't spawn child process: /usr/sbin/apache2 for virtual host secure.enterprise.com:443, failing over to standby process after 3 spawn failures.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "config"
+    }
+  },
+  {
+    "system": "HDFS",
+    "component": "JournalNode",
+    "level": "WARN",
+    "content": "2026-06-20T12:33:09.876Z WARN  [JournalNode: jn02.ha-cluster/10.9.8.7] Edit log segment 87654321-87665432 has mismatched transaction IDs on quorum nodes: jn01 has 87665432, jn03 has 87665430; initiating sync from majority, but 2 pending edits may be lost.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "storage"
+    }
+  },
+  {
+    "system": "Hadoop",
+    "component": "YARN",
+    "level": "ERROR",
+    "content": "2026-06-20T08:19:45.321Z ERROR [YARN Scheduler: rm02.backup.net/172.16.0.9] Queue 'data_analytics' has pending memory request of 256GB but available capacity is only 120GB after reserving for queue 'critical_etl'; 5 jobs starved for > 10 minutes, triggering preemption of low-priority tasks.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "memory"
+    }
+  },
+  {
+    "system": "Linux",
+    "component": "Memory",
+    "level": "ERROR",
+    "content": "Jun 20 18:20:11 memcached-01 kernel: [1122334.556677] Out of memory: Kill process 9876 (java) score 756 or sacrifice child; total-vm: 12345678kB, anon-rss: 8765432kB, shmem-rss: 0kB, oom_reaper: reaped process 9876 after 12s due to memory pressure from 3 concurrent large queries.",
+    "ground_truth": {
+      "severity": "Critical",
+      "category": "memory"
+    }
+  },
+  {
+    "system": "Apache",
+    "component": "mod_authz_core",
+    "level": "ERROR",
+    "content": "[Sat Jun 20 18:55:43.210987 2026] [authz_core:error] [pid 45678] [client 192.0.2.88:54321] AH01630: client denied by server configuration: /var/www/html/restricted/audit_reports/2026Q2_financials.pdf, but also failed to fallback to LDAP group 'finance-auditors' due to LDAP timeout (60s) after 2 attempts.",
+    "ground_truth": {
+      "severity": "Medium",
+      "category": "auth"
+    }
+  },
+  {
+    "system": "BGL",
+    "component": "IONode",
+    "level": "FATAL",
+    "content": "2026-06-20 19:30:11,234 FATAL [IONode: ionode05 (10.7.8.99)] Lustre target /dev/mapper/lustre-ost02 is read-only after detecting 10+ unrecovered write errors in the last 60s; all clients accessing OST02 are being evicted to prevent corruption; manual fsck required.",
+    "ground_truth": {
+      "severity": "Critical",
+      "category": "storage"
+    }
+  },
+  {
+    "system": "HDFS",
+    "component": "Balancer",
+    "level": "WARN",
+    "content": "2026-06-20T13:47:55.432Z WARN  [Balancer: balancer01.dc3/10.11.12.13] Data movement from /default/rack1 to /default/rack2 stalled for 15 minutes due to network congestion on switch sw-03 (utilization 98%); 8 blocks remain unbalanced, exceeding threshold by 12%. Retrying with reduced bandwidth.",
+    "ground_truth": {
+      "severity": "Medium",
+      "category": "network"
+    }
+  },
+  {
+    "system": "Linux",
+    "component": "Filesystem",
+    "level": "ERROR",
+    "content": "Jun 20 20:15:40 nfs-server-02 kernel: [2233445.667788] XFS (dm-0): metadata I/O error in block 0x7f8a3b2c1d00 at offset 0x0000000000000000 length 4096, sector 0x12345678, error -5 (I/O error) on device dm-0, but retry with alternative path also failed; remounting read-only.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "storage"
+    }
+  },
+  {
+    "system": "Apache",
+    "component": "mpm_event",
+    "level": "ERROR",
+    "content": "[Sat Jun 20 21:10:05.678901 2026] [mpm_event:error] [pid 56789] AH00485: scoreboard is full, not enough processes (current: 256, max: 256) and 12 workers are stuck in 'closing' state for > 30s, likely due to slow client 10.8.0.12; forcing graceful restart after 3rd occurrence in 1 hour.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "application"
+    }
+  },
+  {
+    "system": "Hadoop",
+    "component": "DataNode",
+    "level": "FATAL",
+    "content": "2026-06-20T22:25:33.987Z FATAL [DataNode: dn07.staging/10.14.2.77] Volume /data/hdfs/volume4 has reached 98.5% usage and 3 blocks failed to replicate due to insufficient space on all racks; shutting down datanode to prevent corruption, last block BP-987654321-10.12.5.10-1698765432109:blk_9988776655443322.",
+    "ground_truth": {
+      "severity": "Critical",
+      "category": "storage"
+    }
+  },
+  {
+    "system": "BGL",
+    "component": "ServiceNode",
+    "level": "WARN",
+    "content": "2026-06-20 23:05:17,890 WARN  [ServiceNode: svc01 (10.7.2.33)] Heartbeat from compute node cn45 (10.7.2.45) missed 3 consecutive intervals (last seen at 22:55:12); node assumed dead, but 2 jobs with checkpoint state 'committed' are still pending recovery; initiating re-IP over InfiniBand.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "network"
+    }
+  },
+  {
+    "system": "Linux",
+    "component": "CPU",
+    "level": "ERROR",
+    "content": "Jun 20 23:50:22 app-server-09 kernel: [3344556.778899] CPU soft lockup - CPU#3 stuck for 35s! [kswapd0:1234] but also 2 other processes (java:5678, postgres:9012) blocked on same lock; scheduling emergency throttling of all non-critical cgroups.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "cpu"
+    }
+  },
+  {
+    "system": "Apache",
+    "component": "mod_rewrite",
+    "level": "WARN",
+    "content": "[Sun Jun 21 00:15:33.456789 2026] [rewrite:warning] [pid 67890] [client 198.51.100.77:65000] AH00671: RewriteRule loop detected with URI '/legacy/app/oldpath' after 10 iterations; possible misconfiguration in .htaccess, but also detected high session ID collision rate (0.8%) on backend.",
+    "ground_truth": {
+      "severity": "Medium",
+      "category": "config"
+    }
+  },
+  {
+    "system": "HDFS",
+    "component": "Client",
+    "level": "ERROR",
+    "content": "2026-06-21T01:40:12.345Z ERROR [DFSClient: ip-10-20-30-40.ec2.internal/10.20.30.40] Failed to close file /user/hive/warehouse/temp_sales_2026-06-20 due to 4 of 6 datanodes (dn03, dn05, dn09) returning 'block recovery in progress' for block blk_5566778899001122 after 5 retries; client will abort and report to NameNode.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "application"
+    }
+  },
+  {
+    "system": "Hadoop",
+    "component": "HistoryServer",
+    "level": "WARN",
+    "content": "2026-06-21T02:15:07.890Z WARN  [HistoryServer: hs01.analytics/10.15.0.23] Aggregated log file /hadoop/logs/application_1698765432109_0015 for job 'ETL_Daily' is missing 3 task attempts (attempt_0015_m_000012, attempt_0015_r_000007, attempt_0015_m_000019) due to NodeManager nm07 being decommissioned mid-write; partial data may be lost.",
+    "ground_truth": {
+      "severity": "Medium",
+      "category": "storage"
+    }
+  },
+  {
+    "system": "Linux",
+    "component": "Security",
+    "level": "ERROR",
+    "content": "Jun 21 03:00:00 auth-srv-01 auditd[2345]: Audit daemon failed to rotate logs after 5 attempts due to SELinux denial on /var/log/audit/audit.log.1 (type=AVC msg=audit(1712345678.123:456): avc: denied { write } for pid=3456 comm=\"auditd\" name=\"audit.log.1\" dev=\"dm-2\" ino=123456 scontext=system_u:system_r:auditd_t:s0 tcontext=system_u:object_r:var_log_t:s0 tclass=file); logging disabled until manual fix.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "auth"
+    }
+  },
+  {
+    "system": "Apache",
+    "component": "mod_cache",
+    "level": "ERROR",
+    "content": "[Sun Jun 21 03:45:22.123456 2026] [cache:error] [pid 78901] (13)Permission denied: AH00754: Cannot create cache file /var/cache/apache2/mod_cache_disk/9a8b7c6d5e4f3g2h1i0j for URL '/api/v3/products?page=1&size=1000' due to disk quota exceeded on /var (usage 99.7%); falling back to no-cache for 10,000 concurrent requests, causing backend overload.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "storage"
+    }
+  },
+  {
+    "system": "BGL",
+    "component": "ControlNode",
+    "level": "FATAL",
+    "content": "2026-06-21 04:30:55,678 FATAL [ControlNode: cn01-master (10.7.0.1)] Persistent configuration mismatch between 3 of 5 power controllers for rack R12, causing voltage droop > 15% on 8 compute nodes; initiating emergency power-off sequence for rack R12, all jobs will be lost.",
+    "ground_truth": {
+      "severity": "Critical",
+      "category": "config"
+    }
+  },
+  {
+    "system": "HDFS",
+    "component": "DataNode",
+    "level": "WARN",
+    "content": "2026-06-21T05:12:44.567Z WARN  [DataNode: dn12.rack04/10.17.8.99] Replication monitor detected that block blk_1122334455667788 has only 1 replica (below minimum 2) for 18 minutes; 3 separate replication attempts to dn02, dn07, dn09 failed due to 'connection reset' and 'checksum mismatch'; escalating to NameNode.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "network"
+    }
+  },
+  {
+    "system": "Hadoop",
+    "component": "Scheduler",
+    "level": "ERROR",
+    "content": "2026-06-21T06:08:33.210Z ERROR [FairScheduler: rm03.secure/10.18.0.55] Pool 'ad-hoc' has 1500 pending tasks but maxRunningApps=100; 3 apps have been in 'accepted' state for 45 minutes because resource availability is fragmented across 5 racks; 12 nodes have > 80% memory reserved by long-running jobs.",
+    "ground_truth": {
+      "severity": "Medium",
+      "category": "memory"
+    }
+  },
+  {
+    "system": "Linux",
+    "component": "Storage",
+    "level": "ERROR",
+    "content": "Jun 21 07:20:19 backup-01 kernel: [4455667.889900] Buffer I/O error on device sdb1, logical block 987654321, lost page write due to SCSI command timeout (30s) on target 2:0:0:0, but multipath failed over to secondary path after 4 retries with same error; marking device as failed.",
+    "ground_truth": {
+      "severity": "Critical",
+      "category": "storage"
+    }
+  },
+  {
+    "system": "Apache",
+    "component": "mod_security",
+    "level": "FATAL",
+    "content": "[Sun Jun 21 08:05:11.987654 2026] [security:emerg] [pid 89012] AH00045: child process 89012 still did not exit after 10 seconds, sending SIGKILL due to mod_security rule 942100 causing infinite loop on request with body size 2.5MB from IP 203.0.113.89; entire worker slot corrupted.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "application"
+    }
+  },
+  {
+    "system": "BGL",
+    "component": "NetworkRouter",
+    "level": "ERROR",
+    "content": "2026-06-21 09:15:44,321 ERROR [NetworkRouter: router02 (10.7.3.11)] Fabric link between switches sw-04 and sw-07 has flapped 5 times in 2 minutes (last up/down at 09:14:59); 27 compute nodes reporting multicast packet duplication, causing MPI job 5543 to abort with 'communication error'.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "network"
+    }
+  },
+  {
+    "system": "HDFS",
+    "component": "NFS Gateway",
+    "level": "WARN",
+    "content": "2026-06-21T10:30:02.654Z WARN  [NFSGateway: nfs-gw.dmz/10.19.0.12] NFS export /hdfs/data is experiencing high latency (avg 340ms vs baseline 80ms) due to 3 concurrent large directory listings (over 500k files each) from clients 10.20.1.5, 10.20.1.6, and 10.20.1.7; throttling new requests.",
+    "ground_truth": {
+      "severity": "Medium",
+      "category": "network"
+    }
+  },
+  {
+    "system": "Hadoop",
+    "component": "JobTracker",
+    "level": "ERROR",
+    "content": "2026-06-21T11:22:55.123Z ERROR [JobTracker: jt-primary/192.168.10.5] Job job_1698765432109_0023 (Teragen) failed due to 6 map tasks (m_00012 through m_00017) all reporting 'too many fetch failures' from 3 different datanodes; possible network partition between rack A and rack B, but no switch alerts received.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "network"
+    }
+  },
+  {
+    "system": "Linux",
+    "component": "Scheduling",
+    "level": "WARN",
+    "content": "Jun 21 12:40:33 db-replica-03 kernel: [5566778.990011] INFO: task postgres:3456 blocked for more than 120 seconds on 'fuse_inode_9a8b7c6d' due to NFS lock contention; 7 other processes (including 2 backups) waiting on same lock, system load avg 45.2, 34.8, 22.1.",
+    "ground_truth": {
+      "severity": "Medium",
+      "category": "cpu"
+    }
+  },
+  {
+    "system": "Apache",
+    "component": "mod_ldap",
+    "level": "ERROR",
+    "content": "[Sun Jun 21 13:55:01.234567 2026] [ldap:error] [pid 90123] [client 192.0.2.150:49999] AH01695: LDAP query for user 'jdoe' failed with error 'Can't contact LDAP server' after 3 retries to ldaps://ldap.corp.com:636; all 3 replicas (ldap01, ldap02, ldap03) timed out, falling back to local cache that expired 5 minutes ago.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "auth"
+    }
+  },
+  {
+    "system": "BGL",
+    "component": "PowerController",
+    "level": "FATAL",
+    "content": "2026-06-21 14:45:12,789 FATAL [PowerController: pdu-rack09 (10.7.9.44)] Uncorrectable voltage sag detected on PDU outlet 12, affecting 4 compute nodes (cn31-cn34); 2 nodes already powered off, 2 remaining in brownout; triggering immediate job termination for all 12 jobs on rack 09.",
+    "ground_truth": {
+      "severity": "Critical",
+      "category": "config"
+    }
+  },
+  {
+    "system": "HDFS",
+    "component": "CheckpointNode",
+    "level": "WARN",
+    "content": "2026-06-21T15:10:44.321Z WARN  [CheckpointNode: ckpt01.dr/10.21.0.7] FSImage checkpoint for txid 987654321 took 18 minutes (normal 5 min) due to 5 corrupted blocks in edit log; skipping 2 transactions with invalid checksum; standby NameNode may be inconsistent with active.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "storage"
+    }
+  },
+  {
+    "system": "Hadoop",
+    "component": "TaskAttempt",
+    "level": "ERROR",
+    "content": "2026-06-21T16:25:33.987Z ERROR [TaskAttempt: attempt_1698765432109_0024_r_000012_0 on node nm09/10.22.0.33] Reduce task failed with shuffle fetch exception: unable to connect to map output server on 10.22.0.45:45678 for 5 consecutive attempts; possible firewall rule blocking ephemeral ports > 45000, retrying on alternative node after blacklisting.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "network"
+    }
+  },
+  {
+    "system": "Linux",
+    "component": "Cgroup",
+    "level": "ERROR",
+    "content": "Jun 21 17:50:22 app-www-05 systemd[1]: Failed to start user-1001.slice: Unit user-1001.slice is already active, but cgroup memory limit (4G) exceeded by 120% and 3 processes were OOM-killed in the last 10 minutes; cannot enforce new limit, manual intervention required.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "memory"
+    }
+  },
+  {
+    "system": "Apache",
+    "component": "mod_http2",
+    "level": "WARN",
+    "content": "[Sun Jun 21 18:35:12.456789 2026] [http2:warning] [pid 123456] AH03090: stream 45 (client 198.51.100.22) has been stuck in 'idle' state for 90 seconds after sending 75% of response; 8 other streams on same connection also stalled, likely due to client TCP window full, resetting connection after 2nd warning.",
+    "ground_truth": {
+      "severity": "Medium",
+      "category": "network"
+    }
+  },
+  {
+    "system": "BGL",
+    "component": "StorageController",
+    "level": "ERROR",
+    "content": "2026-06-21 19:20:55,234 ERROR [StorageController: sc02 (10.7.5.66)] RAID controller battery backup unit (BBU) has failed self-test 3 times in 24 hours, forcing write-back cache to be disabled on /dev/sda; 6 I/O requests queued for > 10s, 2 jobs waiting on metadata flush.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "storage"
+    }
+  },
+  {
+    "system": "HDFS",
+    "component": "QuotaManager",
+    "level": "ERROR",
+    "content": "2026-06-21T20:05:11.543Z ERROR [QuotaManager: nn-secondary.dc2/10.23.0.9] Directory /user/data_science/projects/experiment_2026 has exceeded its namespace quota (1,000,000 inodes) by 8% due to 85,000 temporary files from failed jobs; 3 new file creations rejected, causing pipeline failures in 5 downstream jobs.",
+    "ground_truth": {
+      "severity": "Medium",
+      "category": "application"
+    }
+  },
+  {
+    "system": "Hadoop",
+    "component": "ApplicationMaster",
+    "level": "FATAL",
+    "content": "2026-06-21T21:15:44.678Z FATAL [ApplicationMaster: app_1698765432109_0025 on node nm12/10.24.0.88] AM crashed due to unhandled exception 'java.lang.OutOfMemoryError: Metaspace' after loading 3,456 classes from 12 different job jars; all 200 tasks will be re-scheduled, but checkpoints from 150 tasks are stale.",
+    "ground_truth": {
+      "severity": "Critical",
+      "category": "memory"
+    }
+  },
+  {
+    "system": "Linux",
+    "component": "DeviceMapper",
+    "level": "ERROR",
+    "content": "Jun 21 22:30:19 storage-node-04 kernel: [6677889.001122] device-mapper: thin: 253:2: metadata operation 'dm_thin_find_block' failed on device vg00-lv_thinpool for block 0xabcdef12 with error -5 (I/O error); 2 thin volumes are now read-only, 4 snapshots invalidated.",
+    "ground_truth": {
+      "severity": "High",
+      "category": "storage"
+    }
+  },
+  {
+    "system": "Apache",
+    "component": "mod_evasive",
+    "level": "WARN",
+    "content": "[Sun Jun 21 23:10:33.321098 2026] [evasive:warning] [pid 234567] client 203.0.113.77 triggered evasive counter (5 hits in 1s) but whitelist check failed due to DNS resolution timeout for 'trusted-partner.com' after 3 attempts; temporarily blacklisting IP for 300s.",
+    "ground_truth": {
+      "severity": "Medium",
+      "category": "network"
+    }
+  },
+  {
+    "system": "BGL",
+    "component": "MetadataServer",
+    "level": "FATAL",
+    "content": "2026-06-21 23:55:01,456 FATAL [MetadataServer: mds01 (10.7.1.10)] Metadata journal replay failed at transaction 0x9a8b7c6d5e4f; 3 consecutive corruption errors detected in log segment /mnt/journal/mds_journal_20260621.log; entering read-only mode, 15 jobs blocked on file create operations.",
+    "ground_truth": {
+      "severity": "Critical",
+      "category": "storage"
+    }
+  },
+  {
+    "system": "HDFS",
+    "component": "Transfer",
+    "level": "ERROR",
+    "content": "2026-06-22T00:20:55.789Z ERROR [DataTransfer: dn15.rack06/10.25.0.101] Block transmission of blk_9988776655443322 from dn15 to dn18 failed after 4 retries due to 'java.net.SocketTimeoutException: 60000ms timeout' on all 3 replica targets; suspected network congestion on spine switch sw-spine-02 (packet drops 12%).",
+    "ground_truth": {
+      "severity": "High",
+      "category": "network"
+    }
+  },
+  {
+    "system": "Hadoop",
+    "component": "MapReduce",
+    "level": "WARN",
+    "content": "2026-06-22T01:10:22.345Z WARN  [MapTask: task_1698765432109_0026_m_000045 on node nm14/10.26.0.44] Map task encountered 3 speculative execution failures due to output file write latency > 200ms for 10 consecutive writes to /tmp/hadoop-mapreduce/staging; switching to in-memory spill despite 70% memory pressure.",
+    "ground_truth": {
+      "severity": "Medium",
+      "category": "application"
+    }
+  }
+]

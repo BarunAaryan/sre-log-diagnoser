@@ -1,0 +1,59 @@
+# ── Credentials & secrets ─────────────────────────────────────────────────────
+.env
+*.env
+.env.local
+secrets.json
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+env/
+.venv/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Data — full datasets (too large for git) ──────────────────────────────────
+data/filtered/
+data/training/sre_training*.jsonl
+data/raw/
+loghub/
+
+# ── Model weights & checkpoints (use HuggingFace Hub instead) ────────────────
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+checkpoints/
+sre-qwen-qlora/
+sre-qwen-adapter/
+outputs/
+
+# ── Kaggle ────────────────────────────────────────────────────────────────────
+kaggle.json
+/kaggle/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDEs ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Logs & temp ───────────────────────────────────────────────────────────────
+*.log
+tmp/
+temp/
